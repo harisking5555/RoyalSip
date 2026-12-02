@@ -46,17 +46,60 @@ const VALID_PAGES: PageId[] = [
   'contact',
 ];
 
-function getInitialPage(): PageId {
-  const pathSegment = window.location.pathname
-    .replace(/^\/+|\/+$/g, '')
-    .toLowerCase() as PageId;
-  if (VALID_PAGES.includes(pathSegment)) {
-    return pathSegment;
+const ROUTE_ALIASES: Record<string, PageId> = {
+  index: 'home',
+  'index.html': 'home',
+  products: 'shop',
+  store: 'shop',
+  packages: 'deals',
+  bundles: 'deals',
+  combos: 'deals',
+  custom: 'custom-event',
+  events: 'custom-event',
+  'about-us': 'about',
+  'company-profile': 'about',
+  'contact-us': 'contact',
+  support: 'contact',
+};
+
+function resolvePageSegment(raw: string): PageId {
+  const normalized = raw.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (VALID_PAGES.includes(normalized as PageId)) {
+    return normalized as PageId;
   }
-  const hashSegment = window.location.hash
-    .replace(/^#\/?/, '')
-    .toLowerCase() as PageId;
-  return VALID_PAGES.includes(hashSegment) ? hashSegment : 'home';
+  return ROUTE_ALIASES[normalized] ?? 'home';
+}
+
+function getInitialPage(): PageId {
+  const params = new URLSearchParams(window.location.search);
+  const redirectedPath = params.get('p');
+  if (redirectedPath) {
+    const resolved = resolvePageSegment(redirectedPath.split('?')[0]);
+    const cleanUrl = resolved === 'home' ? '/' : `/${resolved}`;
+    try {
+      window.history.replaceState({ page: resolved }, '', cleanUrl);
+    } catch {
+      // Ignore history restrictions in sandboxed environments
+    }
+    return resolved;
+  }
+
+  const rawPath = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (rawPath) {
+    const resolved = resolvePageSegment(rawPath);
+    if (ROUTE_ALIASES[rawPath]) {
+      const canonical = resolved === 'home' ? '/' : `/${resolved}`;
+      try {
+        window.history.replaceState({ page: resolved }, '', canonical);
+      } catch {
+        // Ignore history restrictions
+      }
+    }
+    return resolved;
+  }
+
+  const hashSegment = window.location.hash.replace(/^#\/?/, '').toLowerCase();
+  return resolvePageSegment(hashSegment);
 }
 
 export default function App() {

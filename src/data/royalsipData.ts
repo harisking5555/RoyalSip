@@ -15,8 +15,8 @@ export type PageId = 'home' | 'shop' | 'deals' | 'custom-event' | 'about' | 'con
 export const BRAND = {
   name: 'RoyalSip Beverages',
   tagline: 'Turn water into your brand.',
-  domain: 'royalsipbeverages.pk',
-  websiteUrl: 'https://royalsipbeverages.pk',
+  domain: 'royalsip.pk',
+  websiteUrl: 'https://royalsip.pk',
   email: 'info@royalsipbeverages.pk',
   city: 'Lahore, Pakistan',
   sizes: '500ml & 1.5L',

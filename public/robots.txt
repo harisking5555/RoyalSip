@@ -57,5 +57,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Host: https://royalsipbeverages.pk
-Sitemap: https://royalsipbeverages.pk/sitemap.xml
+Host: https://royalsip.pk
+Sitemap: https://royalsip.pk/sitemap.xml

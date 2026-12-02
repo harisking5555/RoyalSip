@@ -2,46 +2,54 @@
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
 >
   <url>
-    <loc>https://royalsipbeverages.pk/</loc>
+    <loc>https://royalsip.pk/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/" />
     <image:image>
       <image:loc>https://i.postimg.cc/XvPVh6j1/royalsip-logo-transparent.png</image:loc>
       <image:title>RoyalSip Beverages Official Logo - Turn Water Into Your Brand</image:title>
-      <image:caption>RoyalSip Beverages custom-label Pure Drinking Water and Fruit Juices in Lahore</image:caption>
+      <image:caption>RoyalSip Beverages custom-label Pure Drinking Water and Fruit Juices all over Lahore</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://royalsipbeverages.pk/shop</loc>
+    <loc>https://royalsip.pk/shop</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/shop" />
   </url>
   <url>
-    <loc>https://royalsipbeverages.pk/deals</loc>
+    <loc>https://royalsip.pk/deals</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/deals" />
   </url>
   <url>
-    <loc>https://royalsipbeverages.pk/custom-event</loc>
+    <loc>https://royalsip.pk/custom-event</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/custom-event" />
   </url>
   <url>
-    <loc>https://royalsipbeverages.pk/about</loc>
+    <loc>https://royalsip.pk/about</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/about" />
   </url>
   <url>
-    <loc>https://royalsipbeverages.pk/contact</loc>
+    <loc>https://royalsip.pk/contact</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/contact" />
   </url>
 </urlset>
