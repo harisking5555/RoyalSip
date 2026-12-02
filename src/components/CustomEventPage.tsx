@@ -6,8 +6,10 @@ import {
   buildMailtoUrl,
   buildWhatsAppUrl,
   PackageTierId,
+  PageId,
   PRICING_TIERS,
 } from '../data/royalsipData';
+import { SeoBreadcrumb } from './SeoBreadcrumb';
 
 const SAMPLE_LABELS: {
   tierId: PackageTierId;
@@ -35,7 +37,11 @@ const SAMPLE_LABELS: {
   },
 ];
 
-export function CustomEventPage() {
+interface CustomEventPageProps {
+  onNavigate?: (page: PageId) => void;
+}
+
+export function CustomEventPage({ onNavigate }: CustomEventPageProps) {
   const [eventType, setEventType] = useState('Wedding / Walima');
   const [eventDate, setEventDate] = useState('');
   const [quantity, setQuantity] = useState(500);
@@ -102,6 +108,9 @@ export function CustomEventPage() {
   return (
     <section className="section-grad-hero border-t border-[#D4AF37]/25 py-12 sm:py-16">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+        {onNavigate && (
+          <SeoBreadcrumb currentLabel="Custom Event" onNavigate={onNavigate} />
+        )}
         {/* Introduction Header */}
         <div className="max-w-3xl">
           <p className="text-xs font-bold tracking-wider text-[#E11D74] uppercase">
@@ -136,7 +145,10 @@ export function CustomEventPage() {
                 <div className="w-full overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7]">
                   <img
                     src={sample.image}
-                    alt={sample.title}
+                    alt={`${sample.title} – RoyalSip Custom Event Bottle`}
+                    title={sample.title}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="aspect-square w-full object-cover"
                   />

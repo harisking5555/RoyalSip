@@ -70,21 +70,21 @@ export function Footer({ onNavigate }: FooterProps) {
   );
 
   const footerLinks: { label: string; page: PageId; href: string }[] = [
-    { label: 'Home', page: 'home', href: '#home' },
-    { label: 'Shop', page: 'shop', href: '#shop' },
-    { label: 'Deals', page: 'deals', href: '#deals' },
-    { label: 'Custom Event', page: 'custom-event', href: '#custom-event' },
-    { label: 'About Us', page: 'about', href: '#about' },
-    { label: 'Contact', page: 'contact', href: '#contact' },
+    { label: 'Home', page: 'home', href: '/' },
+    { label: 'Shop', page: 'shop', href: '/shop' },
+    { label: 'Deals', page: 'deals', href: '/deals' },
+    { label: 'Custom Event', page: 'custom-event', href: '/custom-event' },
+    { label: 'About Us', page: 'about', href: '/about' },
+    { label: 'Contact', page: 'contact', href: '/contact' },
   ];
 
-  const featuredOfferings: { label: string; target: PageId }[] = [
-    { label: 'Basic · Standard · Premium', target: 'shop' },
-    { label: 'Fruit Juices & Flavoured Water', target: 'shop' },
-    { label: 'Bulk Water Packages', target: 'deals' },
-    { label: 'Shadi Royale Event Bundle', target: 'deals' },
-    { label: 'Upload Custom Event Label', target: 'custom-event' },
-    { label: 'Feedback & Complaints Desk', target: 'contact' },
+  const featuredOfferings: { label: string; target: PageId; href: string }[] = [
+    { label: 'Basic · Standard · Premium', target: 'shop', href: '/shop' },
+    { label: 'Fruit Juices & Flavoured Water', target: 'shop', href: '/shop' },
+    { label: 'Bulk Water Packages', target: 'deals', href: '/deals' },
+    { label: 'Shadi Royale Event Bundle', target: 'deals', href: '/deals' },
+    { label: 'Upload Custom Event Label', target: 'custom-event', href: '/custom-event' },
+    { label: 'Feedback & Complaints Desk', target: 'contact', href: '/contact' },
   ];
 
   return (
@@ -95,7 +95,7 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Column 1: Logo Image ONLY + Tagline + Icon-Only Social Buttons */}
           <div className="lg:col-span-4">
             <a
-              href="#home"
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
                 onNavigate('home');
@@ -105,7 +105,10 @@ export function Footer({ onNavigate }: FooterProps) {
             >
               <img
                 src={BRAND.logoUrl}
-                alt="RoyalSip Beverages"
+                alt="RoyalSip Beverages – Custom Label Pure Drinking Water & Juices"
+                title="RoyalSip Beverages – Turn Water Into Your Brand"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="h-12 w-auto object-contain"
               />
@@ -173,7 +176,7 @@ export function Footer({ onNavigate }: FooterProps) {
               {featuredOfferings.map((item) => (
                 <li key={item.label}>
                   <a
-                    href={`#${item.target}`}
+                    href={item.href}
                     onClick={(e) => {
                       e.preventDefault();
                       onNavigate(item.target);

@@ -13,12 +13,12 @@ export function Navbar({ currentPage, cartCount, onNavigate, onOpenCart }: Navba
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navItems: { label: string; page: PageId; href: string }[] = [
-    { label: 'Home', page: 'home', href: '#home' },
-    { label: 'Shop', page: 'shop', href: '#shop' },
-    { label: 'Deals', page: 'deals', href: '#deals' },
-    { label: 'Custom Event', page: 'custom-event', href: '#custom-event' },
-    { label: 'About Us', page: 'about', href: '#about' },
-    { label: 'Contact', page: 'contact', href: '#contact' },
+    { label: 'Home', page: 'home', href: '/' },
+    { label: 'Shop', page: 'shop', href: '/shop' },
+    { label: 'Deals', page: 'deals', href: '/deals' },
+    { label: 'Custom Event', page: 'custom-event', href: '/custom-event' },
+    { label: 'About Us', page: 'about', href: '/about' },
+    { label: 'Contact', page: 'contact', href: '/contact' },
   ];
 
   const whatsappUrl = buildWhatsAppUrl(
@@ -36,7 +36,7 @@ export function Navbar({ currentPage, cartCount, onNavigate, onOpenCart }: Navba
       <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 lg:gap-8 lg:px-8">
         {/* Zone 1: Logo Image ONLY (No text beside logo) */}
         <a
-          href="#home"
+          href="/"
           onClick={(e) => {
             e.preventDefault();
             handleLinkClick('home');
@@ -46,7 +46,9 @@ export function Navbar({ currentPage, cartCount, onNavigate, onOpenCart }: Navba
         >
           <img
             src={BRAND.logoUrl}
-            alt="RoyalSip Beverages"
+            alt="RoyalSip Beverages – Custom Label Pure Drinking Water & Juices"
+            title="RoyalSip Beverages – Turn Water Into Your Brand"
+            decoding="async"
             referrerPolicy="no-referrer"
             className="h-9 w-auto object-contain sm:h-11"
           />

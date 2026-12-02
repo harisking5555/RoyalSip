@@ -179,8 +179,10 @@ export function BeverageRangeSection({
                 <img
                   src={BOTTLE_PHOTOS.juicesRange}
                   alt="Single 500ml RoyalSip Fruit Juices and Flavoured Water bottle surrounded by fresh mango, orange, lime, peach and mint"
+                  title="RoyalSip Fruit Juices & Flavoured Water Collection – Lahore"
                   referrerPolicy="no-referrer"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-square w-full rounded-2xl object-cover"
                 />
               </div>

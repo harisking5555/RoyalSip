@@ -157,7 +157,9 @@ export function Bottle3DSlider({
                     <div className="overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7] sm:col-span-5">
                       <img
                         src={slide.image}
-                        alt={slide.title}
+                        alt={`${slide.title} – ${slide.tag} RoyalSip Lahore`}
+                        title={`${slide.title} (${slide.volume})`}
+                        decoding="async"
                         referrerPolicy="no-referrer"
                         className="aspect-square max-h-[260px] w-full object-cover sm:max-h-none"
                       />

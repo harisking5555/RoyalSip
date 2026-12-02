@@ -1,6 +1,7 @@
 import { ArrowRight, Building2, Check, Download, Globe, Users } from 'lucide-react';
 import { BOTTLE_PHOTOS, BRAND, PageId, PROCESS_STEPS } from '../data/royalsipData';
 import { downloadCompanyProfilePdf } from '../utils/companyProfilePdf';
+import { SeoBreadcrumb } from './SeoBreadcrumb';
 
 interface AboutSectionProps {
   onNavigate?: (page: PageId) => void;
@@ -13,15 +14,18 @@ export function AboutSection({ onNavigate }: AboutSectionProps) {
       className="section-grad-gold border-t border-[#D4AF37]/25 py-12 sm:py-16"
     >
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+        {onNavigate && <SeoBreadcrumb currentLabel="About Us" onNavigate={onNavigate} />}
         {/* Top Hero Intro & Company Profile Download */}
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="rainbow-hover-card overflow-hidden rounded-2xl border border-[#D4AF37]/40 bg-white/95 p-3 shadow-sm">
               <img
                 src={BOTTLE_PHOTOS.trioShowcase}
-                alt="RoyalSip Beverages Basic, Standard, and Premium bottle portfolio"
+                alt="RoyalSip Beverages Basic, Standard, and Premium Pure Drinking Water bottle portfolio"
+                title="RoyalSip Beverages Custom Bottle Collection"
                 referrerPolicy="no-referrer"
                 loading="lazy"
+                decoding="async"
                 className="aspect-square w-full rounded-xl object-cover"
               />
             </div>

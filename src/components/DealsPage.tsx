@@ -11,6 +11,7 @@ import {
   SHOP_PRODUCTS,
   ShopProduct,
 } from '../data/royalsipData';
+import { SeoBreadcrumb } from './SeoBreadcrumb';
 
 interface DealsPageProps {
   onAddToCart: (product: ShopProduct) => void;
@@ -54,6 +55,7 @@ export function DealsPage({ onAddToCart, onNavigate }: DealsPageProps) {
   return (
     <section className="section-grad-royal border-t border-[#D4AF37]/25 py-12 sm:py-16">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+        <SeoBreadcrumb currentLabel="Deals" onNavigate={onNavigate} />
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="text-xs font-bold tracking-wider text-[#E11D74] uppercase">
@@ -127,9 +129,11 @@ export function DealsPage({ onAddToCart, onNavigate }: DealsPageProps) {
                 <div className="mt-3.5 overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7]">
                   <img
                     src={deal.image}
-                    alt={deal.name}
+                    alt={`${deal.name} – ${deal.categoryLabel} Lahore`}
+                    title={`${deal.name} (${deal.priceLabel})`}
                     referrerPolicy="no-referrer"
                     loading="lazy"
+                    decoding="async"
                     className="aspect-square w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
                   />
                 </div>

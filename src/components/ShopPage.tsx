@@ -16,6 +16,7 @@ import {
   ShopProduct,
 } from '../data/royalsipData';
 import { BeverageRangeSection } from './BeverageRangeSection';
+import { SeoBreadcrumb } from './SeoBreadcrumb';
 
 interface ShopPageProps {
   onAddToCart: (product: ShopProduct) => void;
@@ -92,6 +93,7 @@ export function ShopPage({
       {/* 1. Online E-Commerce Storefront */}
       <section className="section-grad-hero border-t border-[#D4AF37]/25 py-12 sm:py-16">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <SeoBreadcrumb currentLabel="Shop" onNavigate={onNavigate} />
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="text-xs font-bold tracking-wider text-[#E11D74] uppercase">
@@ -158,9 +160,11 @@ export function ShopPage({
                   <div className="overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7]">
                     <img
                       src={product.image}
-                      alt={product.name}
+                      alt={`${product.name} – RoyalSip Lahore`}
+                      title={`${product.name} (${product.volume})`}
                       referrerPolicy="no-referrer"
                       loading="lazy"
+                      decoding="async"
                       className="aspect-square w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
                     />
                   </div>
@@ -254,9 +258,11 @@ export function ShopPage({
                     <div className="mt-3 overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7]">
                       <img
                         src={tier.previewImage}
-                        alt={`${tier.name} RoyalSip bottle label`}
+                        alt={`${tier.name} RoyalSip custom Pure Drinking Water bottle label`}
+                        title={`${tier.name} Package (${tier.rangeLabel} PKR/bottle)`}
                         referrerPolicy="no-referrer"
                         loading="lazy"
+                        decoding="async"
                         className="aspect-square w-full object-cover"
                       />
                     </div>

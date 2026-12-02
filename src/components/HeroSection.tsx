@@ -167,6 +167,9 @@ export function HeroSection({ onJumpToSample, onNavigate }: HeroSectionProps) {
                   <img
                     src={active.image}
                     alt={active.imageAlt}
+                    title={active.imageAlt}
+                    fetchPriority="high"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="aspect-square w-full object-cover"
                   />

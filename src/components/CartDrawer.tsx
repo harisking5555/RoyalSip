@@ -16,6 +16,7 @@ import {
   buildWhatsAppUrl,
   ShopProduct,
 } from '../data/royalsipData';
+import { trackSeoEvent } from '../utils/seoManager';
 
 export interface CartItem {
   product: ShopProduct;
@@ -99,6 +100,12 @@ export function CartDrawer({
       orderId,
       total: grandTotal,
       summaryText,
+    });
+    trackSeoEvent('purchase', {
+      transaction_id: orderId,
+      currency: 'PKR',
+      value: grandTotal,
+      payment_type: 'Cash on Delivery',
     });
     setStep('confirmed');
     onClearCart();
@@ -392,7 +399,13 @@ export function CartDrawer({
             {step === 'cart' ? (
               <button
                 type="button"
-                onClick={() => setStep('checkout')}
+                onClick={() => {
+                  trackSeoEvent('begin_checkout', {
+                    currency: 'PKR',
+                    value: grandTotal,
+                  });
+                  setStep('checkout');
+                }}
                 className="rainbow-btn mt-4 w-full rounded-xl px-4 py-3 text-sm font-bold"
               >
                 Proceed to Cash on Delivery

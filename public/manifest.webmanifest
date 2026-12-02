@@ -1,0 +1,17 @@
+{
+  "name": "RoyalSip Beverages — Custom Label Pure Drinking Water & Juices",
+  "short_name": "RoyalSip",
+  "description": "Turn water into your brand. Custom-label 500ml & 1.5L Pure Drinking Water and Fruit Juices delivered all over Lahore with Cash on Delivery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF7",
+  "theme_color": "#D4AF37",
+  "lang": "en-PK",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/XvPVh6j1/royalsip-logo-transparent.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

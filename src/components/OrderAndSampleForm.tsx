@@ -14,8 +14,11 @@ import {
   DRINK_VARIANTS,
   DrinkVariantId,
   PackageTierId,
+  PageId,
   PRICING_TIERS,
 } from '../data/royalsipData';
+import { trackSeoEvent } from '../utils/seoManager';
+import { SeoBreadcrumb } from './SeoBreadcrumb';
 
 export interface OrderPrefill {
   mode: 'feedback' | 'quote' | 'sample';
@@ -28,9 +31,10 @@ export interface OrderPrefill {
 
 interface OrderAndSampleFormProps {
   prefill: OrderPrefill;
+  onNavigate?: (page: PageId) => void;
 }
 
-export function OrderAndSampleForm({ prefill }: OrderAndSampleFormProps) {
+export function OrderAndSampleForm({ prefill, onNavigate }: OrderAndSampleFormProps) {
   const [mode, setMode] = useState<'feedback' | 'quote' | 'sample'>(
     prefill.mode
   );
@@ -104,6 +108,7 @@ export function OrderAndSampleForm({ prefill }: OrderAndSampleFormProps) {
       setSubmittedRef(
         `MSG-${Math.floor(1000 + Math.random() * 9000)}`
       );
+      trackSeoEvent('generate_lead', { lead_type: inquiryType });
       return;
     }
 
@@ -114,6 +119,7 @@ export function OrderAndSampleForm({ prefill }: OrderAndSampleFormProps) {
 
     const orderCode = `RS-${Math.floor(1000 + Math.random() * 9000)}`;
     setSubmittedRef(orderCode);
+    trackSeoEvent('generate_lead', { lead_type: mode, value: quantity });
   };
 
   const compiledMessage =
@@ -159,6 +165,7 @@ export function OrderAndSampleForm({ prefill }: OrderAndSampleFormProps) {
       className="section-grad-prism border-t border-[#D4AF37]/25 py-12 sm:py-16"
     >
       <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8">
+        {onNavigate && <SeoBreadcrumb currentLabel="Contact" onNavigate={onNavigate} />}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Left Contact Card */}
           <div className="lg:col-span-5">

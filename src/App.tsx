@@ -31,6 +31,11 @@ import {
   ShopProduct,
   SolutionPack,
 } from './data/royalsipData';
+import {
+  applyPageSeo,
+  initAnalyticsAndVerification,
+  trackSeoEvent,
+} from './utils/seoManager';
 
 const VALID_PAGES: PageId[] = [
   'home',
@@ -41,13 +46,21 @@ const VALID_PAGES: PageId[] = [
   'contact',
 ];
 
-function getPageFromHash(): PageId {
-  const raw = window.location.hash.replace(/^#\/?/, '').toLowerCase() as PageId;
-  return VALID_PAGES.includes(raw) ? raw : 'home';
+function getInitialPage(): PageId {
+  const pathSegment = window.location.pathname
+    .replace(/^\/+|\/+$/g, '')
+    .toLowerCase() as PageId;
+  if (VALID_PAGES.includes(pathSegment)) {
+    return pathSegment;
+  }
+  const hashSegment = window.location.hash
+    .replace(/^#\/?/, '')
+    .toLowerCase() as PageId;
+  return VALID_PAGES.includes(hashSegment) ? hashSegment : 'home';
 }
 
 export default function App() {
-  const [currentPage, setCurrentPage] = useState<PageId>(() => getPageFromHash());
+  const [currentPage, setCurrentPage] = useState<PageId>(() => getInitialPage());
   const [scrollProgress, setScrollProgress] = useState(0);
 
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
@@ -64,12 +77,24 @@ export default function App() {
   });
 
   useEffect(() => {
-    const onHashChange = () => {
-      setCurrentPage(getPageFromHash());
+    initAnalyticsAndVerification();
+  }, []);
+
+  useEffect(() => {
+    applyPageSeo(currentPage);
+  }, [currentPage]);
+
+  useEffect(() => {
+    const onRouteChange = () => {
+      setCurrentPage(getInitialPage());
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onRouteChange);
+    window.addEventListener('hashchange', onRouteChange);
+    return () => {
+      window.removeEventListener('popstate', onRouteChange);
+      window.removeEventListener('hashchange', onRouteChange);
+    };
   }, []);
 
   useEffect(() => {
@@ -94,7 +119,14 @@ export default function App() {
 
   const navigateTo = (page: PageId) => {
     setCurrentPage(page);
-    window.location.hash = page === 'home' ? '#home' : `#${page}`;
+    const targetPath = page === 'home' ? '/' : `/${page}`;
+    try {
+      if (window.location.pathname !== targetPath) {
+        window.history.pushState({ page }, '', targetPath);
+      }
+    } catch {
+      window.location.hash = page === 'home' ? '#home' : `#${page}`;
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -107,6 +139,12 @@ export default function App() {
         );
       }
       return [...prev, { product, qty: 1 }];
+    });
+    trackSeoEvent('add_to_cart', {
+      currency: 'PKR',
+      value: product.price,
+      item_id: product.sku,
+      item_name: product.name,
     });
     setCartNotice(`Added "${product.name}" to cart`);
   };
@@ -243,7 +281,9 @@ export default function App() {
             />
           )}
 
-          {currentPage === 'custom-event' && <CustomEventPage />}
+          {currentPage === 'custom-event' && (
+            <CustomEventPage onNavigate={navigateTo} />
+          )}
 
           {currentPage === 'about' && (
             <>
@@ -260,7 +300,7 @@ export default function App() {
 
           {currentPage === 'contact' && (
             <>
-              <OrderAndSampleForm prefill={orderPrefill} />
+              <OrderAndSampleForm prefill={orderPrefill} onNavigate={navigateTo} />
               <FaqSection />
             </>
           )}

@@ -189,9 +189,11 @@ export function SolutionsSection({ onSelectPackForQuote }: SolutionsSectionProps
                 <div className="mt-3.5 overflow-hidden rounded-xl border border-slate-100 bg-[#FFFDF7]">
                   <img
                     src={pack.image}
-                    alt={pack.title}
+                    alt={`${pack.title} – ${pack.segment} RoyalSip Lahore`}
+                    title={`${pack.title} (${pack.specs})`}
                     referrerPolicy="no-referrer"
                     loading="lazy"
+                    decoding="async"
                     className="aspect-square w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
                   />
                 </div>
