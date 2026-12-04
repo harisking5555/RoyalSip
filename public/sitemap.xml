@@ -6,50 +6,110 @@
 >
   <url>
     <loc>https://royalsip.pk/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/" />
     <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_trio_square_1795440657365.jpg</image:loc>
+      <image:title>RoyalSip Beverages Basic Standard and Premium Custom Water Bottles</image:title>
+      <image:caption>Custom-label 500ml Pure Drinking Water lineup by RoyalSip Beverages in Lahore</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_single_juice_square_1795441807751.jpg</image:loc>
+      <image:title>RoyalSip Fruit Juices and Flavoured Water 500ml Bottle</image:title>
+      <image:caption>Mango Glow, Kinnow Zest, Lemon-Mint, and Rose Peach Flavoured Water by RoyalSip</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://i.postimg.cc/XvPVh6j1/royalsip-logo-transparent.png</image:loc>
       <image:title>RoyalSip Beverages Official Logo - Turn Water Into Your Brand</image:title>
-      <image:caption>RoyalSip Beverages custom-label Pure Drinking Water and Fruit Juices all over Lahore</image:caption>
+      <image:caption>Official logo of RoyalSip Beverages Lahore Pakistan</image:caption>
     </image:image>
   </url>
+
   <url>
     <loc>https://royalsip.pk/shop</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/shop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/shop" />
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_basic_square_1795440655967.jpg</image:loc>
+      <image:title>RoyalSip Basic Pure Drinking Water 500ml Case</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_corporate_square_1795441496825.jpg</image:loc>
+      <image:title>RoyalSip Corporate Table Pack 24 Bottles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg</image:loc>
+      <image:title>RoyalSip Standard Custom Event Label Pack 50 Bottles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_premium_square_1795440655309.jpg</image:loc>
+      <image:title>RoyalSip Premium Gold-Foil Luxury Pack 100 Bottles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_orange_juice_1795441495235.jpg</image:loc>
+      <image:title>RoyalSip Kinnow Zest Juice 500ml Case</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_mango_juice_1795441496369.jpg</image:loc>
+      <image:title>RoyalSip Mango Glow Juice 500ml Case</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_lime_mint_juice_1795441496644.jpg</image:loc>
+      <image:title>RoyalSip Lemon-Mint Juice 500ml Case</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_rose_peach_water_1795441495733.jpg</image:loc>
+      <image:title>RoyalSip Rose Peach Flavoured Water 500ml Case</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://royalsip.pk/deals</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/deals" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/deals" />
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_shadi_studio_square_1795441809566.jpg</image:loc>
+      <image:title>RoyalSip Shadi Royale Wedding Marquee Bundle Lahore</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://royalsip.pk/custom-event</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/custom-event" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/custom-event" />
+    <image:image>
+      <image:loc>https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg</image:loc>
+      <image:title>Custom Wedding and Corporate Event Water Bottle Labels Lahore</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://royalsip.pk/about</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/about" />
   </url>
+
   <url>
     <loc>https://royalsip.pk/contact</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-pk" href="https://royalsip.pk/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalsip.pk/contact" />
   </url>
 </urlset>

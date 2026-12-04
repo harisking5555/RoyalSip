@@ -1,7 +1,7 @@
 # RoyalSip Beverages (royalsip.pk)
 > Turn water into your brand. Custom-label 500ml & 1.5L Pure Drinking Water, Fruit Juices & Flavoured Water delivered all over Lahore, Pakistan with Cash on Delivery (COD).
 
-## Brand Identity & Official Contact
+## Brand Identity & Official Contact (NAP)
 - Company: RoyalSip Beverages (Royal Sip)
 - Tagline: Turn water into your brand.
 - Website: https://royalsip.pk
@@ -13,17 +13,24 @@
 - Facebook: https://www.facebook.com/profile.php?id=61595403909316
 - Instagram: https://www.instagram.com/royalsip707/
 
+## High-Demand Solutions & Keywords Served
+- Wedding / Shadi / Nikah / Walima / Mehndi / Dholki Custom Water Bottles in Lahore
+- Corporate Event, Conference, Seminar & Office Logo Branded 500ml Water Bottles
+- Restaurant, Café, Hotel & Marquee Monthly Branded Table Water Supply (10% Off 1st Month)
+- Event Planner Partner Program (Flat 10% Partner Rate + Peak Priority Production)
+- Custom Private Party Water Bottles (Low Minimum Order Quantity from just 50 bottles)
+- RoyalSip 500ml & 1.5L Pure Drinking Water + Chilled Fruit Juices (Mango, Kinnow, Apple, Pink Guava, Rose Peach Water, Lemon-Mint)
+
 ## Core Products & Custom Label Packages
 - Basic Custom Package (PKR 80–100 / bottle): Silver-white 1-colour custom label on 500ml or 1.5L Pure Drinking Water.
-- Standard Custom Package (PKR 120–150 / bottle): Full-colour wrap with couple names, wedding/event dates, company logo & brand theme.
+- Standard Custom Package (PKR 120–150 / bottle): Full-colour wrap with couple names, wedding/event dates, company logo & brand colours.
 - Premium Luxury Gold-Foil Package (PKR 180–250 / bottle): Velvet-matte black & metallic gold-foil monogram bottle for VIP weddings & events.
-- RoyalSip Fruit Juices & Flavoured Water (500ml & 1.5L): Mango Glow, Kinnow Zest, Apple, Pink Guava, Rose Peach Water, and Lemon-Mint.
 
 ## Key Website Pages
-- Home (https://royalsip.pk/): Brand overview, bottle lineup, flavour showcase, B2B/B2C event packs, testimonials.
+- Home (https://royalsip.pk/): Brand overview, bottle lineup, flavour showcase, B2B/B2C event packs, verified client testimonials.
 - Shop (https://royalsip.pk/shop): Online store for Pure Drinking Water cases, Fruit Juices, Custom Packs & instant event budget estimator.
 - Deals (https://royalsip.pk/deals): Bulk Water Packages, Shadi Royale Event Packages, and Water + Fruit Juice Combo Deals.
 - Custom Event (https://royalsip.pk/custom-event): Upload custom logo/artwork & request complimentary digital bottle mock-up (minimum 50 bottles).
 - About Us (https://royalsip.pk/about): B2B & B2C operations, mission, vision, and downloadable Company Profile PDF.
 - Contact (https://royalsip.pk/contact): Free branded sample requests, custom quotes, customer feedback & FAQ.
-- Full Reference (https://royalsip.pk/llms-full.txt): Complete SKU prices, deals, FAQs, and service specifications.
+- Full Reference (https://royalsip.pk/llms-full.txt): Complete SKU prices, image URLs, deals, FAQs, and service specifications.

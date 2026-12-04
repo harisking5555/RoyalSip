@@ -107,6 +107,8 @@ export function Footer({ onNavigate }: FooterProps) {
                 src={BRAND.logoUrl}
                 alt="RoyalSip Beverages – Custom Label Pure Drinking Water & Juices"
                 title="RoyalSip Beverages – Turn Water Into Your Brand"
+                width={192}
+                height={48}
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"

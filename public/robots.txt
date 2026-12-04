@@ -2,18 +2,33 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-# Google Search & Images
+# Google Search, Images & Discover
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
-# Microsoft Bing
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+# Bing, DuckDuckGo, Yandex & Apple Search
 User-agent: Bingbot
 Allow: /
 
-# Facebook, WhatsApp, Instagram & Social Crawlers
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Facebook, WhatsApp, Instagram, X & Social Link Scrapers
 User-agent: facebookexternalhit
 Allow: /
 
@@ -32,7 +47,7 @@ Allow: /
 User-agent: Pinterest
 Allow: /
 
-# AI Answer Engines & LLM Search Crawlers (ChatGPT, Perplexity, Claude, Gemini, Apple)
+# AI Answer Engines & LLM Search Crawlers
 User-agent: OAI-SearchBot
 Allow: /
 

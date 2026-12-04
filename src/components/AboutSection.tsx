@@ -23,6 +23,8 @@ export function AboutSection({ onNavigate }: AboutSectionProps) {
                 src={BOTTLE_PHOTOS.trioShowcase}
                 alt="RoyalSip Beverages Basic, Standard, and Premium Pure Drinking Water bottle portfolio"
                 title="RoyalSip Beverages Custom Bottle Collection"
+                width={1000}
+                height={1000}
                 referrerPolicy="no-referrer"
                 loading="lazy"
                 decoding="async"
@@ -57,14 +59,17 @@ export function AboutSection({ onNavigate }: AboutSectionProps) {
               </button>
 
               {onNavigate && (
-                <button
-                  type="button"
-                  onClick={() => onNavigate('custom-event')}
+                <a
+                  href="/custom-event"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('custom-event');
+                  }}
                   className="royal-btn inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-bold shadow-sm active:scale-95"
                 >
                   <span>Customise Your Event</span>
                   <ArrowRight className="h-4 w-4" />
-                </button>
+                </a>
               )}
             </div>
           </div>

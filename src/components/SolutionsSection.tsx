@@ -191,6 +191,8 @@ export function SolutionsSection({ onSelectPackForQuote }: SolutionsSectionProps
                     src={pack.image}
                     alt={`${pack.title} – ${pack.segment} RoyalSip Lahore`}
                     title={`${pack.title} (${pack.specs})`}
+                    width={1000}
+                    height={1000}
                     referrerPolicy="no-referrer"
                     loading="lazy"
                     decoding="async"

@@ -147,6 +147,8 @@ export function CustomEventPage({ onNavigate }: CustomEventPageProps) {
                     src={sample.image}
                     alt={`${sample.title} – RoyalSip Custom Event Bottle`}
                     title={sample.title}
+                    width={1000}
+                    height={1000}
                     loading="lazy"
                     decoding="async"
                     referrerPolicy="no-referrer"

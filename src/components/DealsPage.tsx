@@ -67,14 +67,17 @@ export function DealsPage({ onAddToCart, onNavigate }: DealsPageProps) {
             </h1>
           </div>
 
-          <button
-            type="button"
-            onClick={() => onNavigate('custom-event')}
+          <a
+            href="/custom-event"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('custom-event');
+            }}
             className="rainbow-btn inline-flex items-center gap-2 self-start rounded-xl px-4 py-2.5 text-xs font-bold sm:self-auto whitespace-nowrap"
           >
             <span>Need Custom Event Quote?</span>
             <ArrowRight className="h-3.5 w-3.5" />
-          </button>
+          </a>
         </div>
 
         {/* Clean Gold Underline Filter Tabs */}
@@ -131,6 +134,8 @@ export function DealsPage({ onAddToCart, onNavigate }: DealsPageProps) {
                     src={deal.image}
                     alt={`${deal.name} – ${deal.categoryLabel} Lahore`}
                     title={`${deal.name} (${deal.priceLabel})`}
+                    width={1000}
+                    height={1000}
                     referrerPolicy="no-referrer"
                     loading="lazy"
                     decoding="async"

@@ -107,13 +107,16 @@ export function ShopPage({
               </h1>
             </div>
 
-            <button
-              type="button"
-              onClick={() => onNavigate('custom-event')}
+            <a
+              href="/custom-event"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('custom-event');
+              }}
               className="royal-btn self-start rounded-xl px-4 py-2.5 text-xs font-bold sm:self-auto whitespace-nowrap"
             >
               Upload Custom Event Label
-            </button>
+            </a>
           </div>
 
           {/* Filter Tabs */}
@@ -162,6 +165,8 @@ export function ShopPage({
                       src={product.image}
                       alt={`${product.name} – RoyalSip Lahore`}
                       title={`${product.name} (${product.volume})`}
+                      width={1000}
+                      height={1000}
                       referrerPolicy="no-referrer"
                       loading="lazy"
                       decoding="async"
@@ -260,6 +265,8 @@ export function ShopPage({
                         src={tier.previewImage}
                         alt={`${tier.name} RoyalSip custom Pure Drinking Water bottle label`}
                         title={`${tier.name} Package (${tier.rangeLabel} PKR/bottle)`}
+                        width={1000}
+                        height={1000}
                         referrerPolicy="no-referrer"
                         loading="lazy"
                         decoding="async"

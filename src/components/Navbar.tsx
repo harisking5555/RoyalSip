@@ -48,6 +48,8 @@ export function Navbar({ currentPage, cartCount, onNavigate, onOpenCart }: Navba
             src={BRAND.logoUrl}
             alt="RoyalSip Beverages – Custom Label Pure Drinking Water & Juices"
             title="RoyalSip Beverages – Turn Water Into Your Brand"
+            width={180}
+            height={44}
             decoding="async"
             referrerPolicy="no-referrer"
             className="h-9 w-auto object-contain sm:h-11"

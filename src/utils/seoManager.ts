@@ -12,7 +12,29 @@ export interface PageSeoMeta {
   keywords: string;
   path: string;
   breadcrumbLabel: string;
+  ogImage: string;
+  ogImageAlt: string;
 }
+
+const PUBLIC_PRODUCT_IMAGE_MAP: Record<string, string> = {
+  'prod-water-500-case': 'https://royalsip.pk/src/assets/images/royalsip_basic_square_1795440655967.jpg',
+  'prod-water-1500-case': 'https://royalsip.pk/src/assets/images/royalsip_corporate_square_1795441496825.jpg',
+  'prod-standard-50': 'https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg',
+  'prod-premium-100': 'https://royalsip.pk/src/assets/images/royalsip_premium_square_1795440655309.jpg',
+  'prod-juice-orange': 'https://royalsip.pk/src/assets/images/royalsip_orange_juice_1795441495235.jpg',
+  'prod-juice-mango': 'https://royalsip.pk/src/assets/images/royalsip_mango_juice_1795441496369.jpg',
+  'prod-juice-lime': 'https://royalsip.pk/src/assets/images/royalsip_lime_mint_juice_1795441496644.jpg',
+  'prod-flavoured-peach': 'https://royalsip.pk/src/assets/images/royalsip_rose_peach_water_1795441495733.jpg',
+  basic: 'https://royalsip.pk/src/assets/images/royalsip_basic_square_1795440655967.jpg',
+  standard: 'https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg',
+  premium: 'https://royalsip.pk/src/assets/images/royalsip_premium_square_1795440655309.jpg',
+  'deal-bulk-office': 'https://royalsip.pk/src/assets/images/royalsip_corporate_square_1795441496825.jpg',
+  'deal-bulk-restaurant': 'https://royalsip.pk/src/assets/images/royalsip_trio_square_1795440657365.jpg',
+  'deal-event-shadi': 'https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg',
+  'deal-event-vip': 'https://royalsip.pk/src/assets/images/royalsip_premium_square_1795440655309.jpg',
+  'deal-combo-feast': 'https://royalsip.pk/src/assets/images/royalsip_single_juice_square_1795441807751.jpg',
+  'deal-combo-mehndi': 'https://royalsip.pk/src/assets/images/royalsip_basic_square_1795440655967.jpg',
+};
 
 export const PAGE_SEO: Record<PageId, PageSeoMeta> = {
   home: {
@@ -20,18 +42,22 @@ export const PAGE_SEO: Record<PageId, PageSeoMeta> = {
     description:
       'Turn water into your brand at royalsip.pk. Custom-label 500ml & 1.5L Pure Drinking Water and Fruit Juices delivered all over Lahore with COD.',
     keywords:
-      'royalsip.pk, RoyalSip, Royal Sip, RoyalSip Beverages, Turn water into your brand, pure drinking water Lahore, custom label water bottles Lahore, customized water bottles Pakistan, shadi water bottles Lahore, wedding water bottles Pakistan, nikah water bottles, walima water bottles, mehndi water bottles, corporate logo water bottles Lahore, restaurant branded water bottles, marquee water bottles Lahore, 500ml custom water bottle, 1.5L drinking water Lahore, RoyalSip fruit juices, mango juice 500ml, kinnow juice Lahore, lemon mint drink, rose peach flavoured water, cash on delivery water Lahore, private label bottled water Pakistan',
+      'royalsip.pk, RoyalSip, Royal Sip, RoyalSip Beverages, Turn water into your brand, pure drinking water Lahore, custom label water bottles Lahore, customized water bottles Pakistan, custom water bottle printing Lahore, shadi water bottles Lahore, wedding water bottles Pakistan, nikah water bottles, baraat water bottles, walima water bottles, mehndi water bottles, dholki water bottles, corporate logo water bottles Lahore, restaurant branded water bottles, hotel custom water bottles, marquee water bottles Lahore, event planner water supplier Lahore, 500ml custom water bottle, 1.5L drinking water Lahore, gold foil luxury water bottle, RoyalSip fruit juices, mango juice 500ml, kinnow juice Lahore, apple juice Lahore, pink guava juice, lemon mint drink, rose peach flavoured water, cash on delivery water Lahore, private label bottled water Pakistan',
     path: '/',
     breadcrumbLabel: 'Home',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_trio_square_1795440657365.jpg',
+    ogImageAlt: 'RoyalSip Beverages Basic, Standard and Premium Custom 500ml Bottle Lineup',
   },
   shop: {
     title: 'Shop Water, Fruit Juices & Custom Packs | RoyalSip Lahore',
     description:
       'Order 500ml & 1.5L Pure Drinking Water cases, Mango, Kinnow, Lemon-Mint & Rose Peach water, plus Basic, Standard & Gold-Foil packs at royalsip.pk.',
     keywords:
-      'royalsip.pk shop, buy pure drinking water Lahore, RoyalSip online shop, 500ml water bottle case price Pakistan, 1.5L drinking water Lahore, custom label bottle price PKR, basic silver water bottle, standard wedding water bottle, premium gold foil luxury bottle, Mango Glow juice case, Kinnow Zest orange juice, Lemon Mint shikanjvi bottle, Rose Peach flavoured water, custom water price calculator Lahore, cash on delivery beverages Lahore',
+      'royalsip.pk shop, buy pure drinking water Lahore, RoyalSip online shop, 500ml water bottle case price Pakistan, 1.5L drinking water Lahore, custom label bottle price PKR, basic silver water bottle, standard wedding water bottle, premium gold foil luxury bottle, Mango Glow juice case, Kinnow Zest orange juice, Lemon Mint shikanjvi bottle, Rose Peach flavoured water, RoyalSip Apple Pink Guava juice, custom water price calculator Lahore, cash on delivery beverages Lahore',
     path: '/shop',
     breadcrumbLabel: 'Shop',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_single_juice_square_1795441807751.jpg',
+    ogImageAlt: 'RoyalSip Pure Drinking Water & Fruit Juices Online Store',
   },
   deals: {
     title: 'Bulk Water Packages & Juice Combo Deals | RoyalSip Lahore',
@@ -41,15 +67,19 @@ export const PAGE_SEO: Record<PageId, PageSeoMeta> = {
       'royalsip.pk deals, bulk water packages Lahore, shadi royale marquee bundle, wedding water bottle deals Pakistan, corporate monthly water supply Lahore, restaurant table water plan, event drinks combo Lahore, water and juice combo deal, mehndi refreshment pack, birthday party water bottles, cheap custom water bottles Lahore, wholesale drinking water Lahore, 10% partner rate event planners',
     path: '/deals',
     breadcrumbLabel: 'Deals',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_shadi_studio_square_1795441809566.jpg',
+    ogImageAlt: 'RoyalSip Shadi Royale Wedding Marquee Bundle & Combo Deals',
   },
   'custom-event': {
     title: 'Custom Event Label Designer & Upload | RoyalSip Lahore',
     description:
       'Upload your wedding monogram, couple names, or company logo for custom-label Pure Drinking Water bottles from 50 bottles at royalsip.pk.',
     keywords:
-      'royalsip.pk custom event, custom wedding water bottle label Lahore, couple name water bottle Pakistan, shadi bottle label design free, corporate event branded water bottles, upload custom bottle label, personalised birthday water bottles, dholki bridal shower water bottles, marquee custom water supplier Lahore, gold foil monogram bottle, minimum 50 custom bottles',
+      'royalsip.pk custom event, custom wedding water bottle label Lahore, couple name water bottle Pakistan, shadi bottle label design free, nikah walima custom water bottles, corporate event branded water bottles, upload custom bottle label, personalised birthday water bottles, dholki bridal shower water bottles, marquee custom water supplier Lahore, gold foil monogram bottle, minimum 50 custom bottles',
     path: '/custom-event',
     breadcrumbLabel: 'Custom Event',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_standard_square_1795440655579.jpg',
+    ogImageAlt: 'Custom Wedding and Corporate Event Label Bottles by RoyalSip',
   },
   about: {
     title: 'About RoyalSip Beverages & Company Profile | royalsip.pk',
@@ -59,6 +89,8 @@ export const PAGE_SEO: Record<PageId, PageSeoMeta> = {
       'royalsip.pk about, RoyalSip Beverages company profile, RoyalSip Beverages PDF profile, private label bottled water manufacturer Lahore, B2B marquee water supplier Pakistan, event planner beverage partner Lahore, restaurant private label water supplier, B2C home water delivery Lahore, pure drinking water bottling Pakistan',
     path: '/about',
     breadcrumbLabel: 'About Us',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_corporate_square_1795441496825.jpg',
+    ogImageAlt: 'About RoyalSip Beverages & Official Company Profile',
   },
   contact: {
     title: 'Contact RoyalSip | Free Samples, Quotes & Care | royalsip.pk',
@@ -68,6 +100,8 @@ export const PAGE_SEO: Record<PageId, PageSeoMeta> = {
       'royalsip.pk contact, contact RoyalSip Beverages, RoyalSip WhatsApp 0321-4551473, info@royalsipbeverages.pk, free sample custom water bottles Lahore, custom water bottle quotation Lahore, RoyalSip customer care feedback, Cash on Delivery water order Lahore, book event water supplier Lahore',
     path: '/contact',
     breadcrumbLabel: 'Contact',
+    ogImage: 'https://royalsip.pk/src/assets/images/royalsip_premium_square_1795440655309.jpg',
+    ogImageAlt: 'Contact RoyalSip Beverages for Free Branded Sample Bottles in Lahore',
   },
 };
 
@@ -171,6 +205,8 @@ function updatePageEntitySchema(page: PageId, canonicalUrl: string): void {
               '@type': 'Product',
               name: product.name,
               sku: product.sku,
+              mpn: product.sku,
+              image: PUBLIC_PRODUCT_IMAGE_MAP[product.id] ?? meta.ogImage,
               description: product.summary,
               brand: { '@type': 'Brand', name: BRAND.name },
               offers: {
@@ -191,6 +227,7 @@ function updatePageEntitySchema(page: PageId, canonicalUrl: string): void {
             item: {
               '@type': 'Product',
               name: `${tier.name} Custom Pure Drinking Water Package`,
+              image: PUBLIC_PRODUCT_IMAGE_MAP[tier.id] ?? meta.ogImage,
               description: `${tier.subtitle} — ${tier.includedProducts}`,
               brand: { '@type': 'Brand', name: BRAND.name },
               offers: {
@@ -227,6 +264,7 @@ function updatePageEntitySchema(page: PageId, canonicalUrl: string): void {
             name: deal.name,
             description: deal.contents.join(' | '),
             url: canonicalUrl,
+            image: PUBLIC_PRODUCT_IMAGE_MAP[deal.id] ?? meta.ogImage,
             priceCurrency: 'PKR',
             price: String(deal.priceNumeric),
             priceValidUntil: '2027-12-31',
@@ -246,6 +284,7 @@ function updatePageEntitySchema(page: PageId, canonicalUrl: string): void {
       name: 'Bespoke Custom-Label Pure Drinking Water for Events',
       serviceType: 'Custom Label Bottle Printing & Event Hydration',
       url: canonicalUrl,
+      image: meta.ogImage,
       description: meta.description,
       provider: { '@id': `${BRAND.websiteUrl}/#organization` },
       areaServed: { '@type': 'City', name: 'Lahore' },
@@ -283,6 +322,7 @@ function updatePageEntitySchema(page: PageId, canonicalUrl: string): void {
     name: meta.title,
     url: canonicalUrl,
     description: meta.description,
+    primaryImageOfPage: meta.ogImage,
     isPartOf: { '@id': `${BRAND.websiteUrl}/#website` },
     about: { '@id': `${BRAND.websiteUrl}/#organization` },
   });
@@ -327,8 +367,13 @@ export function applyPageSeo(page: PageId): void {
   upsertMetaTag('property', 'og:title', meta.title);
   upsertMetaTag('property', 'og:description', meta.description);
   upsertMetaTag('property', 'og:url', runtimeUrl);
+  upsertMetaTag('property', 'og:image', meta.ogImage);
+  upsertMetaTag('property', 'og:image:secure_url', meta.ogImage);
+  upsertMetaTag('property', 'og:image:alt', meta.ogImageAlt);
   upsertMetaTag('name', 'twitter:title', meta.title);
   upsertMetaTag('name', 'twitter:description', meta.description);
+  upsertMetaTag('name', 'twitter:image', meta.ogImage);
+  upsertMetaTag('name', 'twitter:image:alt', meta.ogImageAlt);
   upsertLinkTag('canonical', runtimeUrl);
   upsertLinkTag('alternate', runtimeUrl, 'en-pk');
   upsertLinkTag('alternate', runtimeUrl, 'x-default');

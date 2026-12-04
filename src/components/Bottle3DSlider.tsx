@@ -159,6 +159,8 @@ export function Bottle3DSlider({
                         src={slide.image}
                         alt={`${slide.title} – ${slide.tag} RoyalSip Lahore`}
                         title={`${slide.title} (${slide.volume})`}
+                        width={1000}
+                        height={1000}
                         decoding="async"
                         referrerPolicy="no-referrer"
                         className="aspect-square max-h-[260px] w-full object-cover sm:max-h-none"

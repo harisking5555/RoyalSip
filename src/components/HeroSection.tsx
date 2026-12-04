@@ -89,14 +89,17 @@ export function HeroSection({ onJumpToSample, onNavigate }: HeroSectionProps) {
 
             {/* Compact 2 Buttons + Banner Prev/Next Arrows */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={() => onNavigate(active.primaryTarget)}
+              <a
+                href={active.primaryTarget === 'home' ? '/' : `/${active.primaryTarget}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate(active.primaryTarget);
+                }}
                 className="royal-btn inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold shadow-sm active:scale-95 sm:text-sm whitespace-nowrap"
               >
                 <span>{active.primaryLabel}</span>
                 <ArrowRight className="h-3.5 w-3.5" />
-              </button>
+              </a>
 
               <button
                 type="button"
@@ -168,6 +171,8 @@ export function HeroSection({ onJumpToSample, onNavigate }: HeroSectionProps) {
                     src={active.image}
                     alt={active.imageAlt}
                     title={active.imageAlt}
+                    width={1000}
+                    height={1000}
                     fetchPriority="high"
                     decoding="async"
                     referrerPolicy="no-referrer"
